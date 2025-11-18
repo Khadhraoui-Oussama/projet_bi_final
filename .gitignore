@@ -1,6 +1,3 @@
-# Airflow logs
-logs/
-*.log
 
 # Python cache
 __pycache__/
@@ -51,8 +48,6 @@ webserver_config.py
 # dags/data/*.csv
 
 # Cleaned data output (if generated locally)
-cleaned_data/
-output/
 
 # Test files
 .pytest_cache/
